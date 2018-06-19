@@ -31,7 +31,7 @@ For More details, please consult the documentation
 ### fetchAll($result, $resultType)
 * Fetches all result rows as array.
 * The result of seaching on the database.
-* `"MYSQLI_ASSOC"` is default value, you can change it.
+* `"MYSQLI_ASSOC"` is default value, you can change it.The possible values for this parameter are the constants `MYSQLI_NUM`, and `MYSQLI_BOTH`.
 ### fetchAssoc($result)
 * Get query using assoc method.
 ### fetchRow($result)
