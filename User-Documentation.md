@@ -4,13 +4,13 @@ PHPClasses Is a PHP OOP project in which all known entities and processes in the
 ## Database Class : 
 Database Class content 13 Methods : 
 For More details, please consult the documentation
-### getSettings()
-* **This method is use for Login information database.**
-* `$dbHost` is the HOST that you use, if you use a local webserver like xampp, appserve, or wampp, you can set value : 'localhost' 
-* `$dbUser` is your identification name in SQL server , if you use a local webserver like xampp, appserve, or wampp, you can set value :'root'
-* `$dbPass` is your password in SQL server , if you use a local webserver like xampp, or wampp, let an empty value :'',  if you use a appserve application, you should use value that you entred in instllation 
-* `$dbName` is the database name, the class allows just one connection on the database
-* **This method return an array**
+### getSettings() **deprecated Method**
+> * **This method is use for Login information database.**
+> * `$dbHost` is the HOST that you use, if you use a local webserver like xampp, appserve, or wampp, you can set value : 'localhost' 
+> * `$dbUser` is your identification name in SQL server , if you use a local webserver like xampp, appserve, or wampp, you can set value :'root'
+> * `$dbPass` is your password in SQL server , if you use a local webserver like xampp, or wampp, let an empty value :'',  if you use a appserve application, you should use value that you entred in instllation 
+> * `$dbName` is the database name, the class allows just one connection on the database
+> * **This method return an array**
 ### connect()
 * Connect To The DataBase.
 * You can use this method directly
